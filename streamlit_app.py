@@ -298,29 +298,29 @@ def main():
 
     with st.sidebar:
         # --- BRANDING SECTION ---
-        st.title(f"{CLASS_NAME} students using an LLM named")
+        st.title(f"{CLASS_NAME} students playing with LLMs")
         
-        logo_path = Path("logo.jpg")
-        target_url = "https://chat.ilsp.gr"
+        # logo_path = None #Path("logo.jpg")
+        # target_url = "https://chat.ilsp.gr"
 
-        if logo_path.exists():
-            try:
-                with open(logo_path, "rb") as f:
-                    img_bytes = f.read()
-                encoded = base64.b64encode(img_bytes).decode()
+        # if logo_path.exists():
+        #     try:
+        #         with open(logo_path, "rb") as f:
+        #             img_bytes = f.read()
+        #         encoded = base64.b64encode(img_bytes).decode()
                 
-                # Clickable Logo
-                html_code = f'''
-                    <a href="{target_url}" target="_blank">
-                        <img src="data:image/jpeg;base64,{encoded}" width="150" style="margin-top: 10px; margin-bottom: 10px;">
-                    </a>
-                '''
-                st.markdown(html_code, unsafe_allow_html=True)
-            except Exception as e:
-                logger.error(f"Failed to process logo image: {e}")
+        #         # Clickable Logo
+        #         html_code = f'''
+        #             <a href="{target_url}" target="_blank">
+        #                 <img src="data:image/jpeg;base64,{encoded}" width="150" style="margin-top: 10px; margin-bottom: 10px;">
+        #             </a>
+        #         '''
+        #         st.markdown(html_code, unsafe_allow_html=True)
+        #     except Exception as e:
+        #         logger.error(f"Failed to process logo image: {e}")
         
-        # URL Link below the logo
-        st.markdown(f"[{target_url}]({target_url})")
+        # # URL Link below the logo
+        # st.markdown(f"[{target_url}]({target_url})")
 
         st.divider()
         
